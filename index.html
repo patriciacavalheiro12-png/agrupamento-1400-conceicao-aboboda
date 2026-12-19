@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c2b">
+  <meta name="description" content="Conheça o Agrupamento 1400 da Conceição da Abóboda, em São Domingos de Rana, Cascais. Descubra as secções, visite a nossa sede e fale connosco.">
+  <meta name="robots" content="index, follow">
+  <title>Agrupamento 1400 — Conceição da Abóboda | CNE</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --forest: #183c2b;
+      --forest-2: #285d3c;
+      --gold: #efbd4b;
+      --cream: #f7f5ed;
+      --paper: #fffefa;
+      --ink: #1d2b22;
+      --muted: #647168;
+      --line: #e4e1d6;
+      --shadow: 0 16px 42px rgb(23 53 37 / 10%);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font: 16px/1.65 Georgia, "Times New Roman", serif;
+    }
+    a { color: inherit; }
+    .shell { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar {
+      position: sticky;
+      z-index: 5;
+      top: 0;
+      background: rgb(247 245 237 / 94%);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      font-family: system-ui, sans-serif;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--forest);
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: .01em;
+      white-space: nowrap;
+    }
+    .brand-mark { width: 34px; height: 34px; color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--forest-2); }
+    .hero {
+      isolation: isolate;
+      position: relative;
+      min-height: 520px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      margin-top: 24px;
+      padding: 64px 24px;
+      border-radius: 28px;
+      background:
+        radial-gradient(ellipse at 82% 23%, rgb(239 189 75 / 26%), transparent 26%),
+        radial-gradient(ellipse at 16% 95%, rgb(142 174 103 / 32%), transparent 36%),
+        linear-gradient(140deg, #173927 0%, #285c3e 56%, #496a43 100%);
+      color: white;
+      text-align: center;
+    }
+    .hero::before, .hero::after {
+      position: absolute;
+      z-index: -1;
+      content: "";
+      border: 1px solid rgb(255 255 255 / 13%);
+      border-radius: 50%;
+    }
+    .hero::before { width: 460px; height: 460px; right: -130px; top: -190px; }
+    .hero::after { width: 340px; height: 340px; left: -100px; bottom: -180px; }
+    .hero-content { max-width: 760px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #f7d98f;
+      font: 700 12px/1.3 system-ui, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before, .eyebrow::after { width: 22px; height: 1px; background: currentColor; content: ""; }
+    h1, h2, h3, .button, .stat-label, .tag, footer { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    h1 {
+      margin: 20px 0 14px;
+      font-size: clamp(36px, 6vw, 66px);
+      line-height: 1.04;
+      letter-spacing: -.045em;
+    }
+    .hero p { margin: 0 auto; max-width: 600px; color: #e5eee4; font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border: 2px solid transparent;
+      border-radius: 999px;
+      background: var(--forest-2);
+      color: white;
+      font-size: 14px;
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: #34764d; }
+    .button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .button-light { background: var(--gold); color: #25341f; }
+    .button-light:hover { background: #ffd36d; }
+    .button-outline { border-color: rgb(255 255 255 / 65%); background: transparent; }
+    .button-outline:hover { background: rgb(255 255 255 / 12%); }
+    main { padding: 22px 0 34px; }
+    section { padding: 66px 0; border-bottom: 1px solid var(--line); }
+    .section-heading { max-width: 680px; margin-bottom: 26px; }
+    .kicker {
+      margin: 0 0 8px;
+      color: var(--forest-2);
+      font: 800 12px/1.4 system-ui, sans-serif;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h2 { margin: 0; color: var(--forest); font-size: clamp(28px, 4vw, 38px); line-height: 1.15; letter-spacing: -.03em; }
+    h2::after { display: block; width: 44px; height: 4px; margin-top: 14px; border-radius: 3px; background: var(--gold); content: ""; }
+    .intro-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 44px; align-items: start; }
+    .intro-copy p { margin: 0 0 16px; color: #39483e; font-size: 18px; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .stat {
+      min-height: 118px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--paper);
+      box-shadow: 0 5px 16px rgb(23 53 37 / 4%);
+    }
+    .stat strong { display: block; color: var(--forest-2); font: 800 30px/1.2 system-ui, sans-serif; }
+    .stat-label { display: block; margin-top: 7px; color: var(--muted); font-size: 12px; line-height: 1.4; }
+    .section-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+    .card {
+      min-height: 190px;
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--paper);
+      box-shadow: 0 5px 16px rgb(23 53 37 / 4%);
+    }
+    .tag {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: #f5e5bb;
+      color: #4a3b19;
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .card h3 { margin: 18px 0 6px; color: var(--forest-2); font-size: 20px; line-height: 1.2; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .location-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 28px;
+      align-items: center;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+    .location-card h3 { margin: 0 0 8px; color: var(--forest); font: 750 21px/1.3 system-ui, sans-serif; }
+    .location-card p { margin: 0; color: var(--muted); }
+    .contact-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 30px;
+      border-radius: 22px;
+      background: var(--forest);
+      color: white;
+    }
+    .contact-panel h3 { margin: 0 0 8px; font-size: 22px; }
+    .contact-panel p { max-width: 660px; margin: 0; color: #dce8dd; }
+    dialog {
+      width: min(460px, calc(100% - 28px));
+      max-height: min(90vh, 720px);
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: var(--shadow);
+      font-family: system-ui, sans-serif;
+    }
+    dialog::backdrop { background: rgb(10 25 15 / 62%); backdrop-filter: blur(3px); }
+    dialog h2 { margin: 0 0 8px; color: var(--forest); font-size: 25px; }
+    dialog h2::after { display: none; }
+    dialog p { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+    .form-field { display: block; margin-top: 14px; }
+    .form-field span { display: block; margin-bottom: 5px; font-size: 13px; font-weight: 700; }
+    .form-field input {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 12px;
+      border: 1px solid #c9d0c8;
+      border-radius: 10px;
+      background: white;
+      color: var(--ink);
+      font: inherit;
+    }
+    .form-field input:focus { outline: 3px solid rgb(239 189 75 / 55%); border-color: var(--forest-2); }
+    .dialog-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+    .dialog-actions .button { cursor: pointer; }
+    .button-muted { border-color: var(--line); background: transparent; color: var(--muted); }
+    .button-muted:hover { background: var(--cream); }
+    footer { padding: 26px 0 38px; color: var(--muted); text-align: center; font-size: 13px; }
+    .footer-mark { color: var(--forest-2); font-weight: 800; }
+    @media (max-width: 800px) {
+      .section-cards { grid-template-columns: repeat(2, 1fr); }
+      .intro-grid { grid-template-columns: 1fr; gap: 24px; }
+    }
+    @media (max-width: 600px) {
+      .shell { width: min(100% - 28px, 1120px); }
+      .nav { min-height: 60px; gap: 10px; }
+      .brand { font-size: 13px; }
+      .brand-mark { width: 29px; height: 29px; }
+      .nav-links { gap: 14px; overflow-x: auto; }
+      .nav-links a { font-size: 12px; }
+      .nav-links a:nth-child(1) { display: none; }
+      .hero { min-height: 480px; margin-top: 14px; padding: 48px 18px; border-radius: 22px; }
+      .hero p { font-size: 16px; }
+      section { padding: 48px 0; }
+      .section-cards { gap: 10px; }
+      .card { min-height: 170px; padding: 16px; }
+      .card h3 { margin-top: 14px; font-size: 18px; }
+      .location-card, .contact-panel { grid-template-columns: 1fr; display: grid; padding: 22px; }
+      .location-card .button { justify-self: start; }
+      .contact-panel { justify-items: start; }
+      .stats { gap: 9px; }
+      .stat { min-height: 105px; padding: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Agrupamento 1400 — Conceição da Abóboda",
+    "description": "Agrupamento do Corpo Nacional de Escutas em São Domingos de Rana, Cascais.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua de São Valentim 112",
+      "postalCode": "2785-121",
+      "addressLocality": "São Domingos de Rana",
+      "addressCountry": "PT"
+    },
+    "sameAs": [
+      "https://www.facebook.com/escuteiros.aboboda/?locale=pt_PT"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="topbar">
+    <nav class="nav shell" aria-label="Navegação principal">
+      <a class="brand" href="#inicio">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="currentColor" d="M24 3c-3.1 3.7-5.8 7.3-5.8 10.1 0 2.2 1.5 3.8 3.7 4.3-6.1-.6-10.7 3.7-10.7 9.1 0 4.1 2.7 7.5 6.8 8.7l-4.1 7.4h20.2L30 35.2c4.1-1.2 6.8-4.6 6.8-8.7 0-5.4-4.6-9.7-10.7-9.1 2.2-.5 3.7-2.1 3.7-4.3C29.8 10.3 27.1 6.7 24 3Zm0 13.6c1.3 2 3.5 3.3 6.3 3.3-1.9 1.6-2.9 3.3-2.9 5.2 0 2.2 1.2 4.1 3.4 5.4-2.4-.2-4.6.1-6.8 1.2-2.2-1.1-4.4-1.4-6.8-1.2 2.2-1.3 3.4-3.2 3.4-5.4 0-1.9-1-3.6-2.9-5.2 2.8 0 5-1.3 6.3-3.3Z"/>
+        </svg>
+        <span>Agrupamento 1400</span>
+      </a>
+      <div class="nav-links">
+        <a href="#quem">Quem somos</a>
+        <a href="#seccoes">Secções</a>
+        <a href="#sede">Sede</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="shell" id="inicio">
+    <header class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Sempre alerta</span>
+        <h1>Agrupamento 1400<br>Conceição da Abóboda</h1>
+        <p>Corpo Nacional de Escutas · Escutismo Católico Português<br>São Domingos de Rana, Cascais</p>
+        <div class="hero-actions">
+          <button class="button button-light" type="button" id="join">Junta-te a nós <span aria-hidden="true">→</span></button>
+          <a class="button button-outline" href="#sede">Onde estamos</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="quem">
+        <div class="intro-grid">
+          <div class="intro-copy">
+            <div class="section-heading">
+              <p class="kicker">O nosso agrupamento</p>
+              <h2>Quem somos</h2>
+            </div>
+            <p>Somos o Agrupamento de Escuteiros da Conceição da Abóboda, o 1400 do CNE. Acreditamos que crianças e jovens crescem melhor ao ar livre, em equipa e a servir a comunidade.</p>
+            <p>Em maio de 2023, depois de cinco anos de atividade, inaugurámos a nossa sede nova na Rua de São Valentim.</p>
+          </div>
+          <div class="stats" aria-label="Factos sobre o agrupamento">
+            <div class="stat"><strong>1400</strong><span class="stat-label">Número do agrupamento</span></div>
+            <div class="stat"><strong>2023</strong><span class="stat-label">Inauguração da sede</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="seccoes">
+        <div class="section-heading">
+          <p class="kicker">Aprender fazendo</p>
+          <h2>As nossas secções</h2>
+        </div>
+        <div class="section-cards">
+          <article class="card">
+            <span class="tag">6–10 anos</span>
+            <h3>Lobitos</h3>
+            <p>Aventura, jogo e descoberta em Bando.</p>
+          </article>
+          <article class="card">
+            <span class="tag">10–14 anos</span>
+            <h3>Exploradores</h3>
+            <p>Patrulhas, campo e projetos de equipa.</p>
+          </article>
+          <article class="card">
+            <span class="tag">14–18 anos</span>
+            <h3>Pioneiros</h3>
+            <p>Empreendedorismo e serviço à comunidade.</p>
+          </article>
+          <article class="card">
+            <span class="tag">18–22 anos</span>
+            <h3>Caminheiros</h3>
+            <p>Caminho, serviço e compromisso.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sede">
+        <div class="section-heading">
+          <p class="kicker">Visita-nos</p>
+          <h2>A nossa sede</h2>
+        </div>
+        <div class="location-card">
+          <div>
+            <h3>Rua de São Valentim 112</h3>
+            <p>2785-121 São Domingos de Rana<br>Perto das paragens Abóboda (Chafariz) e Conceição da Abóboda.</p>
+          </div>
+          <a class="button" href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0xd1ecfda8502ec05:0xd42b1c86a413a161?entry=s&amp;sa=X&amp;ved=2ahUKEwjRkI_Yut-YAxUYV6QEHezQMtsQ4kB6BAgrEAA&amp;hl=pt" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">⌖</span> Abrir no Google Maps
+          </a>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <div class="contact-panel">
+          <div>
+            <h3>Vem fazer parte da aventura.</h3>
+            <p>Queres inscrever o teu filho ou participar como dirigente? Envia-nos uma mensagem através da nossa página oficial no Facebook: <strong>CNE 1400 - Agrupamento de Escuteiros Conceição da Abóboda AECA</strong>.</p>
+          </div>
+          <a class="button button-light" href="https://www.facebook.com/escuteiros.aboboda/?locale=pt_PT" target="_blank" rel="noopener noreferrer">Falar no Facebook <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer><span class="footer-mark">⚜ Sempre Alerta</span> · Agrupamento 1400 CNE · Conceição da Abóboda</footer>
+  </div>
+    <dialog id="join-dialog" aria-labelledby="join-title">
+      <form id="join-form">
+        <h2 id="join-title">Junta-te a nós ⚜️</h2>
+        <p>Preenche os teus dados. Ao enviar, abre-se o teu programa de email com a mensagem preparada para o agrupamento.</p>
+        <label class="form-field" for="join-name"><span>Nome</span><input id="join-name" name="name" autocomplete="name" required></label>
+        <label class="form-field" for="join-age"><span>Idade</span><input id="join-age" name="age" type="number" min="1" max="99" inputmode="numeric" required></label>
+        <label class="form-field" for="join-email"><span>Email</span><input id="join-email" name="email" type="email" autocomplete="email" required></label>
+        <div class="dialog-actions">
+          <button class="button button-muted" type="button" id="join-cancel">Cancelar</button>
+          <button class="button" type="submit">Enviar por email</button>
+        </div>
+      </form>
+    </dialog>
+    <script>
+      const joinDialog = document.getElementById("join-dialog");
+      const joinForm = document.getElementById("join-form");
+
+      document.getElementById("join").addEventListener("click", () => joinDialog.showModal());
+      document.getElementById("join-cancel").addEventListener("click", () => joinDialog.close());
+      joinDialog.addEventListener("click", (event) => {
+        if (event.target === joinDialog) joinDialog.close();
+      });
+      joinForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!joinForm.reportValidity()) return;
+
+        const formData = new FormData(joinForm);
+        const name = formData.get("name").trim();
+        const age = formData.get("age");
+        const email = formData.get("email").trim();
+        const subject = encodeURIComponent(`Pedido de inscrição - ${name}`);
+        const body = encodeURIComponent(`Olá! Gostava de me juntar ao Agrupamento 1400.\n\nNome: ${name}\nIdade: ${age} anos\nEmail: ${email}`);
+        const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=sa.1400%40escutismo.pt&su=${subject}&body=${body}`;
+        window.open(gmailUrl, "_blank", "noopener,noreferrer");
+        joinDialog.close();
+      });
+    </script>
+</body>
+</html>
